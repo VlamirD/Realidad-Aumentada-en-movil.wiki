@@ -14,7 +14,8 @@ lo que se pretende es hacer un demo del proyecto:"Desarrollar una App de Informa
 *	Procesamiento de imagen: En este módulo el aplicativo móvil ara una búsqueda en la base de datos y mostrara el resultado.
 *	Mostrar el objeto en 3D: En caso del museo el aplicativo móvil a partir del escaneo de la imagen o patrón nos mostrara una imagen en 3D que podrá ser manipulada por el usuario y poder tener una vista desde diferentes puntos.
 *	Mostrar información adicional: Este módulo nos muestra información histórica detallada a partir de lo escaneado con la cámara del dispositivo.
-Uso
+
+## Uso
 *	el uso del aplicativo desarrollado es libre, las personas que tienes interés en conocer la información histórica de los lugares turísticos o restos arqueológicos de los museos.
 
 # REQUERIMIENTOS NO FUNCIONALES:
