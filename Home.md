@@ -16,6 +16,7 @@ lo que se pretende es hacer un demo del proyecto:"Desarrollar una App de Informa
 *	Mostrar información adicional: Este módulo nos muestra información histórica detallada a partir de lo escaneado con la cámara del dispositivo.
 Uso
 *	el uso del aplicativo desarrollado es libre, las personas que tienes interés en conocer la información histórica de los lugares turísticos o restos arqueológicos de los museos.
+
 # REQUERIMIENTOS NO FUNCIONALES:
 * Intel XDK.
 * Phonegap
@@ -24,11 +25,13 @@ Uso
 * Editor de Texto Sublime Text.
 
 ## Compatibilidad
+
 Para el aplicativo que pretende desarrollar se utilizara la tecnología multiplataforma phonegap que hace uso del lenguaje de programación JavaScript.
 
 ## Detalles
-*El aplicativo desarrollado trabajara nativamente y no necesita acceso a internet.
-*Para el almacenamiento de las imágenes y las informaciones históricas de las zonas turísticas y los restos arqueológicos se usara SQlite.
+
+* El aplicativo desarrollado trabajara nativamente y no necesita acceso a internet.
+* Para el almacenamiento de las imágenes y las informaciones históricas de las zonas turísticas y los restos arqueológicos se usara SQlite.
 
 Estudiante:
 Vladimir Diony Chocce Aparco
