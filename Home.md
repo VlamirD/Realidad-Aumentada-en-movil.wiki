@@ -4,9 +4,9 @@ El proyecto que planteamos es: "Desarrollar una App de Información Turística c
 lo que se pretende es hacer un demo del proyecto:"Desarrollar una App de Información Turística con Realidad Aumentada" que se esta panteando para el proyecto de tesis.
 
 # REQUERIMIENTOS FUNCIONALES:
-*	Escaneo de patrón o imagen fija.
-*	Ofrecer información a partir de la imagen o patrón escaneada.
-*	Mostrar una imagen en 3D de los restos arqueológicos.
+	* Escaneo de patrón o imagen fija.
+        * Ofrecer información a partir de la imagen o patrón escaneada.
+        * Mostrar una imagen en 3D de los restos arqueológicos.
 ## Módulos de la aplicación
 *	Vista principal: El usuario podrá visualizar algunas imágenes de lugares con breves detalles históricos.
 *	Escaneo de patrón o imagen: El usuario podrá escanear el patrón o imagen con la cámara de su dispositivo móvil.
