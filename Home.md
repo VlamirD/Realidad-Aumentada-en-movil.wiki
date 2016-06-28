@@ -4,9 +4,10 @@ El proyecto que planteamos es: "Desarrollar una App de Información Turística c
 lo que se pretende es hacer un demo del proyecto:"Desarrollar una App de Información Turística con Realidad Aumentada" que se esta panteando para el proyecto de tesis.
 
 # REQUERIMIENTOS FUNCIONALES:
-	* Escaneo de patrón o imagen fija.
-        * Ofrecer información a partir de la imagen o patrón escaneada.
-        * Mostrar una imagen en 3D de los restos arqueológicos.
+* Escaneo de patrón o imagen fija.
+* Ofrecer información a partir de la imagen o patrón escaneada.
+* Mostrar una imagen en 3D de los restos arqueológicos.
+
 ## Módulos de la aplicación
 *	Vista principal: El usuario podrá visualizar algunas imágenes de lugares con breves detalles históricos.
 *	Escaneo de patrón o imagen: El usuario podrá escanear el patrón o imagen con la cámara de su dispositivo móvil.
@@ -20,9 +21,11 @@ Uso
 * Phonegap
 * WebGl.
 * SQlite.
-* Editor de Texto Sublime Text. 
+* Editor de Texto Sublime Text.
+
 ## Compatibilidad
 Para el aplicativo que pretende desarrollar se utilizara la tecnología multiplataforma phonegap que hace uso del lenguaje de programación JavaScript.
+
 ## Detalles
 *El aplicativo desarrollado trabajara nativamente y no necesita acceso a internet.
 *Para el almacenamiento de las imágenes y las informaciones históricas de las zonas turísticas y los restos arqueológicos se usara SQlite.
